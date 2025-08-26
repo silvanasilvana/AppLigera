@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "341823669595",
+    "project_id": "fir-connect-3f06e",
+    "storage_bucket": "fir-connect-3f06e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341823669595:android:6c346a04341a023b1a067e",
+        "android_client_info": {
+          "package_name": "com.example.pruebaa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "341823669595-e4gj2nujtv0g4uklq1kdc9kkauqtt70f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzU5z2XvWXnKEv7TF5HQpyfO-RwiIysJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "341823669595-e4gj2nujtv0g4uklq1kdc9kkauqtt70f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
